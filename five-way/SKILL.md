@@ -1,4 +1,3 @@
-
 ---
 name: five-way
 description: Apply principled engineering judgment when designing systems, reviewing architecture, refactoring code, or resolving bugs and edge cases. Challenge unnecessary machinery, identify fundamental invariants, and favor durable designs over additive fixes.
